@@ -45,5 +45,3 @@ I've turned these mapping tables into a few free, lightweight web tools so you d
 ---
 
 Found a bug in any of the character mappings or want to add more Alt codes? Feel free to open an issue or send a PR. 
-
-Check out the full set of tools at **[IndicTools.in](https://indictools.in/)**.

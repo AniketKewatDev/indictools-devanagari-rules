@@ -1,0 +1,1 @@
+# indictools-devanagari-rules
